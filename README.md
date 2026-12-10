@@ -86,11 +86,12 @@ A Django marketplace connecting street-food vendors with suppliers, with supplie
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=Paavniramdev&bg=10070C&text=F8F0F3&title_color=C77B9B&icon_color=E5B5C7&border_color=701A3D&hide_border=true" alt="Live GitHub statistics for Paavniramdev" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paavniramdev&show_icons=true&hide_border=true&bg_color=1A0B10&title_color=F2C6D2&icon_color=C77A91&text_color=E8DDE1" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Paavniramdev&theme=dark&hide_border=true&background=1A0B10&ring=C77A91&fire=E6A0B4&currStreakLabel=F2C6D2" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/701A3D/Paavniramdev" alt="GitHub contribution heatmap for Paavniramdev" width="100%" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Paavniramdev&bg_color=1A0B10&color=E8DDE1&line=C77A91&point=F2C6D2&area=true&hide_border=true" />
 </p>
 
 <sub>These visuals are generated from public GitHub activity by external readme services. They are live embeds, not hand-entered totals. If a service is unavailable, the authoritative contribution history remains on my <a href="https://github.com/Paavniramdev">GitHub profile</a>.</sub>
