@@ -8,15 +8,21 @@
   <a href="mailto:paavniramdev2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-701A3D?style=flat-square&logo=gmail&logoColor=F8F0F3" alt="Email" /></a>
 </p>
 
-## About
 
-I'm **Paavni Ramdev**, a Computer Science undergraduate specializing in **Artificial Intelligence & Machine Learning** at **Chitkara University**. I work across AI/ML engineering and software engineering, building systems that connect models, retrieval, APIs, and usable product interfaces.
+## ✨ About
 
-I enjoy the engineering behind intelligent applications: understanding a problem, designing the pipeline, evaluating its behaviour, and improving it with evidence rather than assumptions.
+Hey! I'm **Paavni Ramdev** 👋, an aspiring **AI/ML Engineer & Software Developer** pursuing Computer Science with a specialization in **Artificial Intelligence & Machine Learning** at **Chitkara University** 🎓.
 
-- **Focus:** AI/ML engineering, applied AI, backend systems, and full-stack development.
-- **Currently building:** PaperMind AI — a research-paper understanding and semantic retrieval platform.
-- **Approach:** Understand → Experiment → Measure → Improve.
+🧠 I’m fascinated by the intersection of intelligence and engineering — turning complex ideas into systems that can learn, reason, retrieve information, and solve meaningful problems. From building multimodal AI applications to engineering retrieval pipelines and scalable backend systems, I enjoy taking ideas beyond experimentation and shaping them into functional products.
+
+⚡ I believe great engineering is more than making something work. It's about understanding *why* it works, measuring *how well* it performs, and continuously finding ways to make it better.
+
+- 🔬 **Exploring:** Applied AI, LLMs, RAG, agentic systems, multimodal intelligence, and software architecture.
+- 🚀 **Building:** PaperMind AI — an intelligent research-paper discovery and understanding platform.
+- 🛠️ **Engineering mindset:** Research deeply. Build thoughtfully. Evaluate rigorously. Improve continuously.
+
+🌱 **Understand → Experiment → Engineer → Measure → Evolve.**
+
 
 ## Education
 
@@ -83,18 +89,35 @@ A Django marketplace connecting street-food vendors with suppliers, with supplie
 - **Infosys: Java Programming Fundamentals** · April 2026
 - Featured on **Chitkara University's official YouTube channel**; see the [associated LinkedIn post](https://lnkd.in/p/gNxgcad3).
 
+
+
 ## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paavniramdev&show_icons=true&hide_border=true&bg_color=1A0B10&title_color=F2C6D2&icon_color=C77A91&text_color=E8DDE1" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Paavniramdev&theme=dark&hide_border=true&background=1A0B10&ring=C77A91&fire=E6A0B4&currStreakLabel=F2C6D2" />
+  <img
+    height="165"
+    src="https://github-act-graph.rodriaum.com/graph?username=Paavniramdev&bg_color=1A0B10&color=E8DDE1&line=C77A91&point=F2C6D2&area=true&hide_border=true"
+    alt="Paavni's GitHub Activity Graph"
+  />
+  <img
+    height="165"
+    src="https://streak-stats.demolab.com?user=Paavniramdev&theme=dark&hide_border=true&background=1A0B10&ring=C77A91&fire=E6A0B4&currStreakLabel=F2C6D2"
+    alt="Paavni's GitHub Streak Statistics"
+  />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Paavniramdev&bg_color=1A0B10&color=E8DDE1&line=C77A91&point=F2C6D2&area=true&hide_border=true" />
+  <img
+    src="https://ghchart.rshah.org/701A3D/Paavniramdev"
+    alt="Paavni's GitHub Contribution Calendar"
+    width="100%"
+  />
 </p>
 
-<sub>These visuals are generated from public GitHub activity by external readme services. They are live embeds, not hand-entered totals. If a service is unavailable, the authoritative contribution history remains on my <a href="https://github.com/Paavniramdev">GitHub profile</a>.</sub>
+<p align="center">
+  <sub>GitHub statistics, contribution streaks, and contribution history are generated from public GitHub activity.</sub>
+</p>
+
 
 ## Connect
 
