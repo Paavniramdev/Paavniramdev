@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116" role="img" aria-labelledby="paavni-footer-title">
+  <title id="paavni-footer-title">Build with curiosity. Measure with care. Improve with intent.</title>
+  <defs>
+    <linearGradient id="paavni-footer-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="paavni-footer-glow" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="116" rx="16" fill="#10070C"/>
+  <path d="M70 26H1130" stroke="url(#paavni-footer-rule)" stroke-width="1"/>
+  <path d="M70 26H1130" stroke="#C77B9B" stroke-width="2" opacity="0.35" filter="url(#paavni-footer-glow)"/>
+  <circle cx="70" cy="26" r="2.5" fill="#E5B5C7"/>
+  <circle cx="1130" cy="26" r="2.5" fill="#E5B5C7"/>
+  <text x="600" y="68" fill="#F8F0F3" font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="middle" letter-spacing="1.2">Build with curiosity. Measure with care.</text>
+  <text x="600" y="91" fill="#C77B9B" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" letter-spacing="3.2">IMPROVE WITH INTENT  ·  PAAVNI RAMDEV</text>
+  <circle cx="84" cy="80" r="3" fill="#701A3D">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1116" cy="80" r="3" fill="#C77B9B">
+    <animate attributeName="opacity" values="1;0.3;1" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>

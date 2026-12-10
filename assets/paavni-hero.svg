@@ -1,1 +1,86 @@
-Assets folder
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="paavni-hero-title paavni-hero-desc">
+  <title id="paavni-hero-title">Paavni Ramdev — AI/ML Engineering and Software Engineering</title>
+  <desc id="paavni-hero-desc">A cinematic midnight-wine hero with a fine technical grid, orbiting geometry, a flowing animated signal path, and a glowing rose underline.</desc>
+  <defs>
+    <linearGradient id="paavni-hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="0.56" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#451126"/>
+      <animate attributeName="x1" values="0;0.18;0" dur="18s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="paavni-hero-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.05"/>
+      <stop offset="0.5" stop-color="#C77B9B" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#E5B5C7" stop-opacity="0.04"/>
+      <animate attributeName="x2" values="0.6;1;0.6" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="paavni-hero-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D"/>
+      <stop offset="0.48" stop-color="#E5B5C7"/>
+      <stop offset="1" stop-color="#C77B9B"/>
+    </linearGradient>
+    <pattern id="paavni-hero-grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#E5B5C7" stroke-opacity="0.075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#E5B5C7" fill-opacity="0.22"/>
+    </pattern>
+    <radialGradient id="paavni-hero-halo">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paavni-hero-soft-glow" x="-80%" y="-400%" width="260%" height="900%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <mask id="paavni-hero-fade">
+      <linearGradient id="paavni-hero-mask-grad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="white"/>
+        <stop offset="0.8" stop-color="white"/>
+        <stop offset="1" stop-color="#777"/>
+      </linearGradient>
+      <rect width="1200" height="420" fill="url(#paavni-hero-mask-grad)"/>
+    </mask>
+  </defs>
+
+  <rect width="1200" height="420" rx="22" fill="url(#paavni-hero-bg)"/>
+  <rect width="1200" height="420" rx="22" fill="url(#paavni-hero-grid)"/>
+  <ellipse cx="930" cy="205" rx="330" ry="270" fill="url(#paavni-hero-halo)"/>
+  <path d="M0 340 C220 280 360 390 560 330 S930 255 1200 320" fill="none" stroke="url(#paavni-hero-glow)" stroke-width="1.2" opacity="0.55"/>
+
+  <g fill="none" stroke="#C77B9B" stroke-opacity="0.38">
+    <ellipse cx="965" cy="204" rx="175" ry="78" transform="rotate(-24 965 204)" stroke-width="1.1"/>
+    <ellipse cx="965" cy="204" rx="175" ry="78" transform="rotate(54 965 204)" stroke-width="0.8" stroke-dasharray="3 8"/>
+    <circle cx="965" cy="204" r="112" stroke-width="0.8" stroke-dasharray="2 9"/>
+    <path d="M965 72V336M833 204H1097" stroke-opacity="0.2" stroke-dasharray="2 8"/>
+  </g>
+  <g fill="#E5B5C7">
+    <circle cx="965" cy="92" r="3.2"/>
+    <circle cx="1102" cy="160" r="2.5" opacity="0.8"/>
+    <circle cx="868" cy="286" r="2.8" opacity="0.8"/>
+  </g>
+  <circle cx="965" cy="204" r="7" fill="#C77B9B" opacity="0.9" filter="url(#paavni-hero-soft-glow)"/>
+  <circle cx="965" cy="204" r="20" fill="none" stroke="#E5B5C7" stroke-opacity="0.35">
+    <animate attributeName="r" values="16;28;16" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.35;0.04;0.35" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <g mask="url(#paavni-hero-fade)">
+    <path d="M-20 315 C110 315 150 255 245 270 S390 355 485 280 S650 175 760 215 S910 300 1020 220 S1120 150 1230 172" fill="none" stroke="#701A3D" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-20 315 C110 315 150 255 245 270 S390 355 485 280 S650 175 760 215 S910 300 1020 220 S1120 150 1230 172" fill="none" stroke="url(#paavni-hero-line)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="10 18" filter="url(#paavni-hero-soft-glow)">
+      <animate attributeName="stroke-dashoffset" from="0" to="-280" dur="16s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="84" y="91" fill="#E5B5C7" font-size="13" letter-spacing="4.5">ENGINEERING · INTELLIGENCE · IMPACT</text>
+    <text x="80" y="190" fill="#F8F0F3" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="-1.7">PAAVNI</text>
+    <text x="80" y="258" fill="#F8F0F3" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="-1.7">RAMDEV</text>
+    <rect x="82" y="283" width="360" height="3" rx="1.5" fill="#701A3D" opacity="0.5" filter="url(#paavni-hero-soft-glow)"/>
+    <rect x="82" y="283" width="360" height="2" rx="1" fill="url(#paavni-hero-line)" filter="url(#paavni-hero-soft-glow)">
+      <animate attributeName="width" values="120;360;260;360" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="84" y="328" fill="#E5B5C7" font-size="17" letter-spacing="1.4">AI/ML ENGINEERING  <tspan fill="#701A3D">|</tspan>  SOFTWARE ENGINEERING</text>
+    <text x="84" y="365" fill="#C77B9B" font-size="12" letter-spacing="3.2">BUILD WITH CURIOSITY. MEASURE WITH CARE.</text>
+  </g>
+  <path d="M1120 34h34M1137 17v34" stroke="#E5B5C7" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="1154" cy="34" r="3" fill="#C77B9B"/>
+</svg>
